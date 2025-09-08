@@ -14,8 +14,8 @@ FLARE - 2d action rpg engine
 
 delta3d - 3d simulation endine
 
-AlephOne - game engine for Bungies's 
+AlephOne - game engine for Bungies' game Marathon
 
-ScummVM - 
+ScummVM - Website that allows you to use games on the platforms they weren't designed for
 
-bulletphysics - 
+bulletphysics - Collision engine
