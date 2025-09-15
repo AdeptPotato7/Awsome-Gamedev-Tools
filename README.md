@@ -41,24 +41,30 @@ Game Marketing:
   Pricing
   Getting people aware of the game and trying to sell it
 
-Game Programming:
-  Writing the code for the game
-    AI
-      Game AI programmer
-      AI tools developer
-    Graphics
-      Shader programmer
-      Rendering programmer
-    Physics
-      Game physics programmer
-      Collision detection programmer
-    UI
-      UI frontend developer
-      UI systems programmer
-    Engine
-      Gameplay engine programmer
-      Graphics engine programmer
-      Engine tools programmer
-    Multiplayer
-      Matchmaking enineer
-      Online systems programmer
+- Game Programming:
+Writing the code for the game
+
+AI:
+	Game AI programmer, 
+	AI tools developer
+	
+Graphics:
+	Shader programmer, 
+	Rendering programmer
+	
+Physics:
+	Game physics programmer, 
+	Collision detection programmer
+	
+ UI:
+	UI frontend developer, 
+	UI systems programmer
+
+Engine:
+	Gameplay engine programmer, 
+	Graphics engine programmer, 
+	Engine tools programmer
+
+Multiplayer:
+	Matchmaking engineer, 
+	Online systems programmer
